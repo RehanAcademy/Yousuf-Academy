@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yousuf Academy - Premium Online Institute</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&family=Outfit:wght@400;500;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body dir="ltr">
+
+    <!-- Sticky Navbar -->
+    <nav class="navbar glass" id="navbar">
+        <a href="#" class="logo">
+            <i class="fa-solid fa-moon"></i> Yousuf Academy
+        </a>
+        <div class="nav-links">
+            <a href="#home" class="active" data-i18n="navHome">Home</a>
+            <a href="#courses" data-i18n="navCourses">Courses</a>
+            <a href="#tools" data-i18n="navTools">Marketplace</a>
+            <a href="#dashboard" data-i18n="navDashboard">Portal</a>
+        </div>
+        <div class="nav-actions">
+            <select class="lang-selector" id="languageSelect">
+                <option value="en">English</option>
+                <option value="ur">اردو (Urdu)</option>
+                <option value="ar">العربية (Arabic)</option>
+            </select>
+            <a href="#enroll" class="btn btn-primary" data-i18n="startJourney">Start Journey</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="home">
+        <div class="hero-background">
+            <div class="blob blob-1"></div>
+            <div class="blob blob-2"></div>
+            <div class="blob blob-3"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-subtitle" data-i18n="heroSubtitle">Yousuf Academy - The Future of Tech</div>
+            <h1 class="hero-title"><span class="gradient-text" data-i18n="heroTitle">Master Artificial Intelligence &
+                    Computer Science</span></h1>
+            <p class="hero-description" data-i18n="heroDesc">
+                Join our premium elite institute to master AI, Data Science, and Cyber Security with 100% professional
+                tools and A-Z expert guidance.
+            </p>
+            <div class="hero-buttons">
+                <a href="#courses" class="btn btn-primary" data-i18n="enrollNow">Enroll Now <i
+                        class="fa-solid fa-arrow-right"></i></a>
+                <a href="#features" class="btn btn-secondary" data-i18n="exploreCourses">Explore Courses</a>
+            </div>
+
+            <div class="stats-container">
+                <div class="stat-item glass panel">
+                    <span class="stat-number">10K+</span>
+                    <span class="stat-label" data-i18n="statStudents">Active Learners</span>
+                </div>
+                <div class="stat-item glass panel">
+                    <span class="stat-number">50+</span>
+                    <span class="stat-label" data-i18n="statTutors">Premium Tools</span>
+                </div>
+                <div class="stat-item glass panel">
+                    <span class="stat-number">A-Z</span>
+                    <span class="stat-label" data-i18n="statCourses">Certified Mastery</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Courses / Features Section -->
+    <section class="section container" id="courses">
+        <div class="section-header">
+            <div class="section-subtitle" data-i18n="featuresSub">Why Choose Us</div>
+            <h2 class="section-title gradient-text" data-i18n="featuresTitle">Complete Premium Learning Experience</h2>
+        </div>
+        <div class="courses-grid">
+            <!-- AI Card -->
+            <div class="course-card glass-panel">
+                <div class="course-card-bg"></div>
+                <div class="course-icon"><i class="fa-solid fa-brain"></i></div>
+                <h3 class="course-title" data-i18n="course1Title">AI & Machine Learning</h3>
+                <p class="course-desc" data-i18n="course1Desc">Master Neural Networks, LLMs, and Generative AI from
+                    basics to advanced production.</p>
+                <ul class="course-features">
+                    <li><i class="fa-solid fa-gears"></i> <span data-i18n="featTools">Premium AI Tools Included</span>
+                    </li>
+                    <li><i class="fa-solid fa-terminal"></i> <span data-i18n="featProjects">Real-world AI
+                            Projects</span></li>
+                    <li><i class="fa-solid fa-certificate"></i> <span data-i18n="featCert">Global Certification</span>
+                    </li>
+                </ul>
+            </div>
+            <!-- Data Science Card -->
+            <div class="course-card glass-panel">
+                <div class="course-card-bg"></div>
+                <div class="course-icon"><i class="fa-solid fa-chart-line"></i></div>
+                <h3 class="course-title" data-i18n="course2Title">Data Science & Analysis</h3>
+                <p class="course-desc" data-i18n="course2Desc">Learn predictive modeling, big data analytics, and
+                    visualization like a pro.</p>
+                <ul class="course-features">
+                    <li><i class="fa-solid fa-database"></i> <span data-i18n="featBigData">Big Data
+                            Infrastructure</span></li>
+                    <li><i class="fa-solid fa-brain"></i> <span data-i18n="featInsight">Advanced Predictive
+                            Insights</span></li>
+                    <li><i class="fa-solid fa-check-double"></i> <span>100% Practical</span></li>
+                </ul>
+            </div>
+            <!-- Cyber Security Card -->
+            <div class="course-card glass-panel">
+                <div class="course-card-bg"></div>
+                <div class="course-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                <h3 class="course-title" data-i18n="course3Title">Cyber Security & Hacking</h3>
+                <p class="course-desc" data-i18n="course3Desc">Advanced ethical hacking, network defense, and digital
+                    forensics certification.</p>
+                <ul class="course-features">
+                    <li><i class="fa-solid fa-user-secret"></i> <span data-i18n="featPentest">Elite Penetration
+                            Testing</span></li>
+                    <li><i class="fa-solid fa-lock"></i> <span data-i18n="featSecurity">Enterprise Grade Security</span>
+                    </li>
+                    <li><i class="fa-solid fa-laptop-code"></i> <span>24/7 Virtual Labs</span></li>
+                </ul>
+            </div>
+            <!-- Web Dev Card -->
+            <div class="course-card glass-panel">
+                <div class="course-card-bg"></div>
+                <div class="course-icon"><i class="fa-solid fa-code"></i></div>
+                <h3 class="course-title" data-i18n="course4Title">Full-Stack Development</h3>
+                <p class="course-desc" data-i18n="course4Desc">A-Z guide to building modern, premium web applications
+                    using Next.js, AI, and Cloud.</p>
+                <ul class="course-features">
+                    <li><i class="fa-solid fa-layer-group"></i> <span data-i18n="featArch">Modern Architecture</span>
+                    </li>
+                    <li><i class="fa-solid fa-bolt"></i> <span data-i18n="featPerformance">Performance Optimized</span>
+                    </li>
+                    <li><i class="fa-solid fa-rocket"></i> <span data-i18n="featDeployment">Global Deployment</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tools Marketplace -->
+    <section class="section container" id="tools">
+        <div class="section-header">
+            <div class="section-subtitle" data-i18n="toolsSub">Marketplace</div>
+            <h2 class="section-title gradient-text" data-i18n="toolsTitle">Premium Tools for Tech Elites</h2>
+        </div>
+        <div class="tools-grid" id="toolsGrid">
+            <!-- Tools will be injected by JavaScript for better interactivity -->
+        </div>
+
+        <!-- Tool Detail Modal -->
+        <div class="modal-overlay" id="toolModal">
+            <div class="modal-content glass-panel">
+                <button class="modal-close" id="closeModal">&times;</button>
+                <div id="modalBody">
+                    <!-- Dynamic Content -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Marketplace Guide -->
+        <div class="marketplace-guide mt-5 glass-panel">
+            <div class="guide-header">
+                <i class="fa-solid fa-circle-question fa-2x gradient-text"></i>
+                <h3 data-i18n="guideTitle">A-Z: How to Buy & Use Tools</h3>
+            </div>
+            <div class="guide-steps">
+                <div class="step">
+                    <div class="step-num">01</div>
+                    <div class="step-content">
+                        <h4 data-i18n="step1Title">Select Your Tool</h4>
+                        <p data-i18n="step1Desc">Browse our curated list of premium IT tools.</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-num">02</div>
+                    <div class="step-content">
+                        <h4 data-i18n="step2Title">Secure Checkout</h4>
+                        <p data-i18n="step2Desc">Pay securely with instant access.</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-num">03</div>
+                    <div class="step-content">
+                        <h4 data-i18n="step3Title">Detailed Video Guide</h4>
+                        <p data-i18n="step3Desc">Get a complete walkthrough on how to profit.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portal Preview Section -->
+    <section class="section container" id="dashboard">
+        <div class="dashboard-preview">
+            <div class="dash-text">
+                <div class="section-subtitle" data-i18n="dashSub">Portal</div>
+                <h2 class="section-title gradient-text" data-i18n="dashTitle">Advanced Tech Dashboard</h2>
+                <p class="text-muted mt-4 mb-4" data-i18n="dashDesc">Manage your projects, track tool licenses, and
+                    access exclusive labs in one integrated portal.</p>
+                <a href="#" class="btn btn-primary mt-4" data-i18n="dashBtn">Access Portal</a>
+            </div>
+            <div class="dash-mockup glass-panel">
+                <div class="dash-ui">
+                    <div class="dash-ui-header">
+                        <div class="dash-dot r"></div>
+                        <div class="dash-dot y"></div>
+                        <div class="dash-dot g"></div>
+                    </div>
+                    <div class="dash-ui-body">
+                        <div class="dash-sidebar">
+                            <div class="dash-menu-item active"><i class="fa-solid fa-cloud"></i> <span
+                                    data-i18n="dashOverview">Cloud Overview</span></div>
+                            <div class="dash-menu-item"><i class="fa-solid fa-flask"></i> <span
+                                    data-i18n="dashClasses">Lab Access</span></div>
+                            <div class="dash-menu-item"><i class="fa-solid fa-cart-shopping"></i> <span
+                                    data-i18n="dashFees">Marketplace Orders</span></div>
+                            <div class="dash-menu-item"><i class="fa-solid fa-file-lines"></i> <span
+                                    data-i18n="dashMaterials">Documentation</span></div>
+                        </div>
+                        <div class="dash-content">
+                            <div class="dash-card">
+                                <div class="dash-card-info">
+                                    <h4 data-i18n="dashActiveCourse">Current Track</h4>
+                                    <p class="gradient-text" data-i18n="dashTajweed">Generative AI 101</p>
+                                </div>
+                                <div class="badge">Live Deployment</div>
+                            </div>
+                            <div class="dash-card">
+                                <div class="dash-card-info">
+                                    <h4 data-i18n="dashNextClass">Live Lab</h4>
+                                    <p data-i18n="dashTime">Starting Now</p>
+                                </div>
+                                <i class="fa-solid fa-microchip fa-2x" style="color:var(--accent-1)"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Stories Section -->
+    <section class="section container" id="reviews">
+        <div class="section-header">
+            <div class="section-subtitle" data-i18n="reviewsSub">Success Stories</div>
+            <h2 class="section-title gradient-text" data-i18n="reviewsTitle">What Our Tech Leaders Say</h2>
+        </div>
+        <div class="reviews-grid">
+            <div class="review-card glass-panel">
+                <div class="review-stars">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                        class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                </div>
+                <p class="review-text" data-i18n="review1Text">“The AI course and the provided tools helped me automate
+                    my business processes in weeks. Truly state-of-the-art.”</p>
+                <div class="reviewer">
+                    <div class="reviewer-avatar">A</div>
+                    <div class="reviewer-info">
+                        <h4 data-i18n="review1Name">Alex Rivera</h4>
+                        <p>AI Engineer</p>
+                    </div>
+                </div>
+            </div>
+            <div class="review-card glass-panel">
+                <div class="review-stars">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                        class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                </div>
+                <p class="review-text" data-i18n="review2Text">“The Full-Stack guide is amazing. It covers everything
+                    from A to Z, and the Urdu support made complex concepts so easy.”</p>
+                <div class="reviewer">
+                    <div class="reviewer-avatar">S</div>
+                    <div class="reviewer-info">
+                        <h4 data-i18n="review2Name">Sara Khan</h4>
+                        <p>Full-Stack Developer</p>
+                    </div>
+                </div>
+            </div>
+            <div class="review-card glass-panel">
+                <div class="review-stars">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                        class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                </div>
+                <p class="review-text" data-i18n="review3Text">“A truly premium experience. The pentesting tools are
+                    professional grade and the documentation is flawless.”</p>
+                <div class="reviewer">
+                    <div class="reviewer-avatar">J</div>
+                    <div class="reviewer-info">
+                        <h4 data-i18n="review3Name">James Wilson</h4>
+                        <p>Security Researcher</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h3><i class="fa-solid fa-code gradient-text"></i> Yousuf Academy</h3>
+                <p data-i18n="footerDesc">Elite IT & Computer Science Institute. 100% professional courses and tools for
+                    the tech leaders of tomorrow.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-github"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fa-brands fa-discord"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3 data-i18n="footerQuick">Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="#home" data-i18n="navHome">Home</a></li>
+                    <li><a href="#courses" data-i18n="navCourses">Courses</a></li>
+                    <li><a href="#tools" data-i18n="navTools">Marketplace</a></li>
+                    <li><a href="#dashboard" data-i18n="navDashboard">Portal</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3 data-i18n="footerLegal">Support</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Technical Support</a></li>
+                    <li><a href="#">Tool Documentation</a></li>
+                    <li><a href="#">License Agreement</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p data-i18n="footerRights">© 2026 Yousuf Academy IT. All Tech Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+</body>
+
+</html>
